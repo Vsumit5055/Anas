@@ -1,0 +1,756 @@
+/* =========================================================
+   SMART COMPUTER & NETWORK
+   NEWSLETTER SECTION
+========================================================= */
+
+.newsletter-section {
+    position: relative;
+    width: 100%;
+    padding: 100px 20px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 15% 50%,
+            rgba(0, 140, 255, 0.10),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 50%,
+            rgba(120, 70, 255, 0.10),
+            transparent 35%
+        ),
+        #080b12;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.newsletter-container {
+    position: relative;
+    z-index: 2;
+
+    max-width: 1200px;
+    min-height: 440px;
+
+    margin: 0 auto;
+    padding: 65px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 50px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(17, 23, 35, 0.98),
+            rgba(10, 14, 24, 0.96)
+        );
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.newsletter-content {
+    max-width: 680px;
+}
+
+
+.newsletter-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    border: 1px solid rgba(0, 153, 255, 0.25);
+    border-radius: 50px;
+
+    background: rgba(0, 153, 255, 0.08);
+
+    color: #4db8ff;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+.newsletter-title {
+    margin: 20px 0 15px;
+
+    color: #ffffff;
+
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.1;
+    font-weight: 800;
+}
+
+
+.newsletter-description {
+    max-width: 620px;
+
+    margin-bottom: 30px;
+
+    color: #9ba7b8;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.newsletter-form {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+
+    max-width: 650px;
+}
+
+
+.newsletter-input-wrapper {
+    position: relative;
+    flex: 1;
+}
+
+
+.newsletter-input-icon {
+    position: absolute;
+
+    top: 50%;
+    left: 18px;
+
+    transform: translateY(-50%);
+
+    color: #7d8999;
+
+    pointer-events: none;
+}
+
+
+.newsletter-input {
+    width: 100%;
+    height: 58px;
+
+    padding: 0 20px 0 48px;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 12px;
+
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.045);
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.newsletter-input::placeholder {
+    color: #687383;
+}
+
+
+.newsletter-input:focus {
+    border-color: rgba(0, 153, 255, 0.65);
+
+    background: rgba(255, 255, 255, 0.065);
+
+    box-shadow:
+        0 0 0 4px rgba(0, 153, 255, 0.08);
+}
+
+
+.newsletter-input.input-error {
+    border-color: #ff4d67;
+
+    box-shadow:
+        0 0 0 4px rgba(255, 77, 103, 0.08);
+}
+
+
+.newsletter-input.input-success {
+    border-color: #32d583;
+
+    box-shadow:
+        0 0 0 4px rgba(50, 213, 131, 0.08);
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.newsletter-button {
+    height: 58px;
+
+    padding: 0 25px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #008cff,
+        #0066ff
+    );
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 12px 30px rgba(0, 115, 255, 0.22);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+
+.newsletter-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 16px 35px rgba(0, 115, 255, 0.32);
+
+    filter: brightness(1.08);
+}
+
+
+.newsletter-button:active {
+    transform: translateY(0);
+}
+
+
+.newsletter-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================================
+   MESSAGES
+========================================================= */
+
+.newsletter-message {
+    display: none;
+
+    align-items: center;
+    gap: 10px;
+
+    max-width: 650px;
+
+    margin-top: 16px;
+    padding: 13px 16px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.newsletter-message.show {
+    display: flex;
+
+    animation:
+        newsletterMessageIn 0.35s ease forwards;
+}
+
+
+.newsletter-success {
+    border: 1px solid rgba(50, 213, 131, 0.25);
+
+    background: rgba(50, 213, 131, 0.08);
+
+    color: #55e49a;
+}
+
+
+.newsletter-error {
+    border: 1px solid rgba(255, 77, 103, 0.25);
+
+    background: rgba(255, 77, 103, 0.08);
+
+    color: #ff7185;
+}
+
+
+@keyframes newsletterMessageIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   PRIVACY
+========================================================= */
+
+.newsletter-privacy {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 17px;
+
+    color: #687383;
+
+    font-size: 12px;
+}
+
+
+.newsletter-privacy i {
+    color: #7d8999;
+}
+
+
+/* =========================================================
+   VISUAL
+========================================================= */
+
+.newsletter-visual {
+    position: relative;
+
+    min-height: 330px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.newsletter-icon-card {
+    position: relative;
+
+    width: 170px;
+    height: 170px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(0, 153, 255, 0.25);
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(0, 140, 255, 0.18),
+            rgba(0, 0, 0, 0.05)
+        );
+
+    box-shadow:
+        0 0 80px rgba(0, 140, 255, 0.14);
+
+    animation: newsletterFloat 5s ease-in-out infinite;
+}
+
+
+.newsletter-main-icon {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #008cff,
+        #6655ff
+    );
+
+    color: #ffffff;
+
+    font-size: 35px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 110, 255, 0.30);
+}
+
+
+.newsletter-icon-ring {
+    position: absolute;
+
+    border: 1px solid rgba(0, 153, 255, 0.14);
+
+    border-radius: 50%;
+}
+
+
+.ring-one {
+    width: 215px;
+    height: 215px;
+}
+
+
+.ring-two {
+    width: 275px;
+    height: 275px;
+}
+
+
+/* =========================================================
+   ORBS
+========================================================= */
+
+.newsletter-orb {
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(1px);
+
+    pointer-events: none;
+}
+
+
+.newsletter-orb-one {
+    width: 100px;
+    height: 100px;
+
+    top: 20px;
+    right: 20px;
+
+    background: rgba(0, 140, 255, 0.08);
+
+    animation: newsletterOrbMove 7s ease-in-out infinite;
+}
+
+
+.newsletter-orb-two {
+    width: 70px;
+    height: 70px;
+
+    bottom: 25px;
+    left: 20px;
+
+    background: rgba(125, 80, 255, 0.08);
+
+    animation: newsletterOrbMove 9s ease-in-out infinite reverse;
+}
+
+
+/* =========================================================
+   FLOATING CARDS
+========================================================= */
+
+.newsletter-floating-card {
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 11px 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+
+    background: rgba(13, 18, 29, 0.90);
+
+    color: #dce5f0;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+.newsletter-floating-card i {
+    color: #4db8ff;
+}
+
+
+.newsletter-card-one {
+    top: 35px;
+    right: 10px;
+
+    animation:
+        newsletterFloatSmall 4s ease-in-out infinite;
+}
+
+
+.newsletter-card-two {
+    bottom: 45px;
+    left: 5px;
+
+    animation:
+        newsletterFloatSmall 4.5s ease-in-out infinite reverse;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes newsletterFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+@keyframes newsletterFloatSmall {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+
+@keyframes newsletterOrbMove {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(15px, -15px);
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .newsletter-container {
+        grid-template-columns: 1fr;
+
+        padding: 50px 40px;
+
+        text-align: center;
+    }
+
+
+    .newsletter-content {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+
+    .newsletter-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    .newsletter-form {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    .newsletter-privacy {
+        justify-content: center;
+    }
+
+
+    .newsletter-visual {
+        min-height: 280px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .newsletter-section {
+        padding: 65px 15px;
+    }
+
+
+    .newsletter-container {
+        padding: 40px 20px;
+
+        border-radius: 20px;
+
+        gap: 25px;
+    }
+
+
+    .newsletter-title {
+        font-size: 32px;
+    }
+
+
+    .newsletter-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+
+    .newsletter-button {
+        width: 100%;
+    }
+
+
+    .newsletter-visual {
+        min-height: 250px;
+    }
+
+
+    .newsletter-icon-card {
+        width: 135px;
+        height: 135px;
+    }
+
+
+    .newsletter-main-icon {
+        width: 75px;
+        height: 75px;
+
+        font-size: 28px;
+    }
+
+
+    .ring-one {
+        width: 175px;
+        height: 175px;
+    }
+
+
+    .ring-two {
+        width: 220px;
+        height: 220px;
+    }
+
+
+    .newsletter-card-one {
+        top: 10px;
+        right: 0;
+    }
+
+
+    .newsletter-card-two {
+        bottom: 20px;
+        left: 0;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .newsletter-container {
+        padding: 35px 16px;
+    }
+
+
+    .newsletter-title {
+        font-size: 28px;
+    }
+
+
+    .newsletter-floating-card {
+        padding: 9px 11px;
+
+        font-size: 10px;
+    }
+
+
+    .newsletter-card-one {
+        right: -5px;
+    }
+
+
+    .newsletter-card-two {
+        left: -5px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .newsletter-icon-card,
+    .newsletter-floating-card,
+    .newsletter-orb {
+        animation: none;
+    }
+
+}

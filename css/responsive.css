@@ -1,0 +1,409 @@
+/* =========================================================
+   SMART COMPUTER & NETWORK
+   RESPONSIVE FOUNDATION + NAVBAR
+========================================================= */
+
+
+/* =========================================================
+   LARGE TABLET / SMALL DESKTOP
+   <= 1200px
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    :root {
+        --container-padding: 1rem;
+    }
+
+    .navbar-container {
+        gap: var(--space-4);
+    }
+
+    .nav-list {
+        gap: 0;
+    }
+
+    .nav-link {
+        padding-inline:
+            0.65rem;
+    }
+
+    .account-text {
+        display: none;
+    }
+
+    .account-link {
+        width: 42px;
+        padding:
+            0.4rem;
+
+        justify-content: center;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+   <= 1024px
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --navbar-height: 72px;
+    }
+
+    .navbar-container {
+        min-height:
+            var(--navbar-height);
+    }
+
+    .brand-mark {
+        width: 40px;
+        height: 40px;
+    }
+
+    .brand-name {
+        font-size:
+            0.82rem;
+    }
+
+    .brand-subtitle {
+        font-size:
+            0.61rem;
+    }
+
+    .navbar-menu {
+        position: fixed;
+
+        top: var(--navbar-height);
+        left: 0;
+
+        width: 100%;
+
+        max-height: 0;
+
+        overflow: hidden;
+
+        background:
+            rgba(255, 255, 255, 0.98);
+
+        border-bottom:
+            1px solid transparent;
+
+        box-shadow:
+            none;
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transform:
+            translateY(-8px);
+
+        transition:
+            max-height var(--transition-slow),
+            opacity var(--transition-base),
+            visibility var(--transition-base),
+            transform var(--transition-base),
+            border-color var(--transition-base),
+            box-shadow var(--transition-base);
+    }
+
+    .navbar-menu.open {
+        max-height:
+            calc(100vh - var(--navbar-height));
+
+        overflow-y:
+            auto;
+
+        opacity: 1;
+
+        visibility: visible;
+
+        transform:
+            translateY(0);
+
+        border-color:
+            var(--color-border);
+
+        box-shadow:
+            var(--shadow-lg);
+    }
+
+    .nav-list {
+        width: 100%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 0;
+
+        padding:
+            0.75rem var(--container-padding)
+            1rem;
+    }
+
+    .nav-item {
+        width: 100%;
+    }
+
+    .nav-link {
+        width: 100%;
+
+        min-height:
+            48px;
+
+        padding:
+            0.75rem 0.9rem;
+
+        justify-content:
+            flex-start;
+
+        font-size:
+            var(--fs-base);
+    }
+
+    .nav-link:hover {
+        background:
+            var(--color-surface-soft);
+    }
+
+    .nav-link::after {
+        left: 0;
+
+        bottom: 50%;
+
+        width: 3px;
+        height: 0;
+
+        transform:
+            translateY(50%);
+
+        transition:
+            height var(--transition-base);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+        width: 3px;
+        height: 22px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar-actions {
+        margin-left: auto;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   <= 768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+    :root {
+        --container-padding: 0.9rem;
+    }
+
+    .navbar-container {
+        gap:
+            0.5rem;
+    }
+
+    .brand {
+        gap:
+            0.55rem;
+    }
+
+    .brand-mark {
+        width: 38px;
+        height: 38px;
+    }
+
+    .brand-mark svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .brand-name {
+        font-size:
+            0.76rem;
+    }
+
+    .brand-subtitle {
+        margin-top:
+            0.15rem;
+
+        font-size:
+            0.56rem;
+
+        letter-spacing:
+            0.1em;
+    }
+
+    .navbar-actions {
+        gap:
+            0.15rem;
+    }
+
+    .nav-action,
+    .account-link,
+    .menu-toggle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .nav-action svg,
+    .account-link svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .account-link {
+        display: none;
+    }
+
+    .counter {
+        top: 2px;
+        right: 0;
+    }
+
+    .search-panel {
+        padding:
+            0.7rem 0;
+    }
+
+    .search-input-wrapper {
+        min-height:
+            48px;
+
+        padding-left:
+            0.8rem;
+    }
+
+    .search-submit {
+        min-height:
+            38px;
+
+        padding-inline:
+            0.9rem;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   <= 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    :root {
+        --navbar-height: 68px;
+    }
+
+    .navbar-container {
+        min-height:
+            var(--navbar-height);
+    }
+
+    .navbar-menu {
+        top:
+            var(--navbar-height);
+    }
+
+    .brand-name {
+        max-width:
+            155px;
+
+        overflow:
+            hidden;
+
+        text-overflow:
+            ellipsis;
+    }
+
+    .brand-subtitle {
+        display: none;
+    }
+
+    .brand-mark {
+        width: 36px;
+        height: 36px;
+    }
+
+    .nav-action,
+    .menu-toggle {
+        width: 38px;
+        height: 38px;
+    }
+
+    .search-input-wrapper {
+        gap:
+            0.5rem;
+    }
+
+    .search-input-wrapper input {
+        font-size:
+            var(--fs-sm);
+    }
+
+    .search-submit {
+        padding-inline:
+            0.75rem;
+
+        font-size:
+            0.8rem;
+    }
+}
+
+
+/* =========================================================
+   EXTRA SMALL DEVICES
+   <= 360px
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .brand-name {
+        max-width:
+            125px;
+
+        font-size:
+            0.7rem;
+    }
+
+    .navbar-actions {
+        gap:
+            0;
+    }
+
+    .nav-action,
+    .menu-toggle {
+        width: 36px;
+        height: 36px;
+    }
+
+    .nav-action svg,
+    .menu-toggle span {
+        transform-origin:
+            center;
+    }
+
+    .search-submit {
+        font-size:
+            0.75rem;
+
+        padding-inline:
+            0.65rem;
+    }
+}
