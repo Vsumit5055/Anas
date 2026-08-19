@@ -1,0 +1,570 @@
+/* =========================================================
+   SMART COMPUTER & NETWORK
+   FLASH DEALS / SPECIAL OFFERS
+========================================================= */
+
+.flash-deals-section {
+    position: relative;
+    width: 100%;
+    padding: 90px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(255, 68, 68, 0.08),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(0, 153, 255, 0.07),
+            transparent 30%
+        ),
+        #080b10;
+}
+
+.flash-deals-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        );
+    background-size: 40px 40px;
+    mask-image: linear-gradient(
+        to bottom,
+        black,
+        transparent
+    );
+}
+
+.flash-deals-container {
+    position: relative;
+    width: min(1400px, 92%);
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.flash-deals-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.flash-deals-heading {
+    max-width: 650px;
+}
+
+.flash-deals-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    color: #ff4d4d;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.flash-deals-eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    background: #ff4d4d;
+}
+
+.flash-deals-heading h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1.05;
+    font-weight: 800;
+}
+
+.flash-deals-heading h2 span {
+    color: #ff4d4d;
+}
+
+.flash-deals-heading p {
+    margin: 16px 0 0;
+    color: #9da5b4;
+    line-height: 1.7;
+    font-size: 0.98rem;
+}
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+.deal-countdown-wrapper {
+    flex-shrink: 0;
+    padding: 18px 22px;
+    border: 1px solid rgba(255, 77, 77, 0.25);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    backdrop-filter: blur(12px);
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.countdown-label {
+    margin-bottom: 10px;
+    color: #8f98a8;
+    text-align: center;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.deal-countdown {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.countdown-box {
+    min-width: 58px;
+    padding: 9px 8px;
+    text-align: center;
+    border-radius: 10px;
+    background: #111722;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.countdown-box span {
+    display: block;
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.countdown-box small {
+    display: block;
+    margin-top: 3px;
+    color: #727c8e;
+    font-size: 0.58rem;
+    text-transform: uppercase;
+}
+
+.countdown-separator {
+    color: #ff4d4d;
+    font-size: 1.3rem;
+    font-weight: 800;
+    animation: countdownBlink 1s infinite;
+}
+
+@keyframes countdownBlink {
+    50% {
+        opacity: 0.35;
+    }
+}
+
+
+/* =========================================================
+   PRODUCT GRID
+========================================================= */
+
+.flash-deals-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+
+/* =========================================================
+   PRODUCT CARD
+========================================================= */
+
+.deal-product-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 18px;
+    background: #0e131b;
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.22);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.deal-product-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255, 77, 77, 0.4);
+    box-shadow:
+        0 25px 55px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.deal-image-wrapper {
+    position: relative;
+    height: 245px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle,
+            #1a2330,
+            #0c1016
+        );
+}
+
+.deal-product-image {
+    width: 100%;
+    height: 100%;
+    padding: 28px;
+    object-fit: contain;
+    transition:
+        transform 0.45s ease,
+        filter 0.45s ease;
+}
+
+.deal-product-card:hover .deal-product-image {
+    transform: scale(1.08);
+    filter: brightness(1.08);
+}
+
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.deal-discount-badge {
+    position: absolute;
+    z-index: 3;
+    top: 15px;
+    left: 15px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    color: #ffffff;
+    background: #ff4141;
+    font-size: 0.75rem;
+    font-weight: 800;
+    box-shadow: 0 8px 20px rgba(255, 65, 65, 0.25);
+}
+
+.deal-status-badge {
+    position: absolute;
+    z-index: 2;
+    right: 14px;
+    bottom: 14px;
+    padding: 6px 9px;
+    border-radius: 6px;
+    color: #d9e1ec;
+    background: rgba(5, 8, 12, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.6rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    backdrop-filter: blur(8px);
+}
+
+
+/* =========================================================
+   WISHLIST
+========================================================= */
+
+.deal-wishlist-btn {
+    position: absolute;
+    z-index: 5;
+    top: 14px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: #ffffff;
+    background: rgba(10, 14, 20, 0.72);
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.deal-wishlist-btn:hover {
+    color: #ff4d4d;
+    background: #ffffff;
+    transform: scale(1.08);
+}
+
+.deal-wishlist-btn.active {
+    color: #ff4d4d;
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.deal-product-content {
+    padding: 20px;
+}
+
+.deal-brand {
+    display: block;
+    margin-bottom: 7px;
+    color: #6e7a8e;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.deal-product-content h3 {
+    min-height: 48px;
+    margin: 0;
+    color: #f5f7fa;
+    font-size: 1rem;
+    line-height: 1.45;
+    font-weight: 700;
+}
+
+.deal-rating {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+}
+
+.deal-rating span {
+    color: #ffc107;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.deal-rating small {
+    color: #737d8d;
+    font-size: 0.68rem;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.deal-price {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.deal-sale-price {
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.deal-original-price {
+    color: #687282;
+    font-size: 0.82rem;
+    text-decoration: line-through;
+}
+
+
+/* =========================================================
+   STOCK
+========================================================= */
+
+.deal-stock-info {
+    margin-top: 17px;
+}
+
+.deal-stock-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: #8993a3;
+    font-size: 0.68rem;
+    font-weight: 600;
+}
+
+.deal-stock-text span:first-child {
+    color: #ff7272;
+}
+
+.deal-stock-bar {
+    width: 100%;
+    height: 5px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #242b35;
+}
+
+.deal-stock-bar span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(
+        90deg,
+        #ff4141,
+        #ff7a45
+    );
+    transition: width 1s ease;
+}
+
+
+/* =========================================================
+   CART BUTTON
+========================================================= */
+
+.deal-cart-btn {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 18px;
+    border: 1px solid rgba(255, 77, 77, 0.35);
+    border-radius: 10px;
+    color: #ffffff;
+    background: rgba(255, 65, 65, 0.1);
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.deal-cart-btn span {
+    margin-right: 5px;
+}
+
+.deal-cart-btn:hover {
+    background: #ff4141;
+    border-color: #ff4141;
+    transform: translateY(-2px);
+}
+
+.deal-cart-btn.added {
+    background: #159957;
+    border-color: #159957;
+}
+
+
+/* =========================================================
+   COUNTDOWN FINISHED
+========================================================= */
+
+.deal-countdown.expired {
+    opacity: 0.6;
+}
+
+.deal-countdown.expired .countdown-box span {
+    color: #ff4d4d;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .flash-deals-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .flash-deals-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .deal-countdown-wrapper {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .deal-countdown {
+        justify-content: center;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .flash-deals-section {
+        padding: 65px 0;
+    }
+
+    .flash-deals-container {
+        width: 90%;
+    }
+
+    .flash-deals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .deal-image-wrapper {
+        height: 235px;
+    }
+
+    .deal-countdown-wrapper {
+        padding: 15px;
+    }
+
+    .countdown-box {
+        min-width: 52px;
+    }
+
+    .countdown-box span {
+        font-size: 1.1rem;
+    }
+
+    .countdown-separator {
+        font-size: 1rem;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .countdown-box {
+        min-width: 45px;
+        padding: 8px 5px;
+    }
+
+    .countdown-box span {
+        font-size: 0.95rem;
+    }
+
+    .countdown-box small {
+        font-size: 0.5rem;
+    }
+
+    .countdown-separator {
+        font-size: 0.8rem;
+    }
+
+}

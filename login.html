@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Login to SMART COMPUTER & NETWORK"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b1220"
+    >
+
+    <title>Login | SMART COMPUTER & NETWORK</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Authentication Styles -->
+    <link
+        rel="stylesheet"
+        href="css/auth.css"
+    >
+</head>
+
+<body>
+
+    <!-- =====================================================
+         AUTH PAGE
+    ====================================================== -->
+
+    <main class="auth-page">
+
+        <!-- Background Decoration -->
+        <div class="auth-background">
+            <span class="bg-orb bg-orb-one"></span>
+            <span class="bg-orb bg-orb-two"></span>
+            <span class="bg-grid"></span>
+        </div>
+
+
+        <!-- =================================================
+             AUTH CONTAINER
+        ================================================== -->
+
+        <div class="auth-container">
+
+            <!-- Brand -->
+            <a
+                href="index.html"
+                class="auth-brand"
+                aria-label="SMART COMPUTER & NETWORK Home"
+            >
+
+                <span class="auth-brand-mark">
+                    SCN
+                </span>
+
+                <span class="auth-brand-text">
+                    <strong>
+                        SMART COMPUTER
+                    </strong>
+
+                    <small>
+                        & NETWORK
+                    </small>
+                </span>
+
+            </a>
+
+
+            <!-- Auth Card -->
+            <section class="auth-card">
+
+                <!-- Header -->
+                <div class="auth-card-header">
+
+                    <div class="auth-icon">
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                    </div>
+
+                    <span class="auth-eyebrow">
+                        WELCOME BACK
+                    </span>
+
+                    <h1>
+                        Sign in to your account
+                    </h1>
+
+                    <p>
+                        Access your orders, wishlist and personalized
+                        shopping experience.
+                    </p>
+
+                </div>
+
+
+                <!-- Status Message -->
+                <div
+                    id="authMessage"
+                    class="auth-message"
+                    role="alert"
+                    aria-live="polite"
+                ></div>
+
+
+                <!-- Login Form -->
+                <form
+                    id="loginForm"
+                    class="auth-form"
+                    novalidate
+                >
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="loginEmail">
+                            Email Address
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-envelope input-icon"></i>
+
+                            <input
+                                type="email"
+                                id="loginEmail"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                        <span
+                            class="field-error"
+                            id="loginEmailError"
+                        ></span>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <div class="label-row">
+
+                            <label for="loginPassword">
+                                Password
+                            </label>
+
+                            <a href="forgot-password.html">
+                                Forgot Password?
+                            </a>
+
+                        </div>
+
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-lock input-icon"></i>
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-password-toggle="loginPassword"
+                                aria-label="Show password"
+                            >
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                        <span
+                            class="field-error"
+                            id="loginPasswordError"
+                        ></span>
+
+                    </div>
+
+
+                    <!-- Remember Me -->
+                    <div class="form-options">
+
+                        <label class="checkbox-label">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                                name="remember"
+                            >
+
+                            <span class="custom-checkbox">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                Remember me
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Submit -->
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                    >
+
+                        <span class="button-text">
+                            Sign In
+                        </span>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+
+                <!-- Divider -->
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+
+                <!-- Register -->
+                <div class="auth-switch">
+
+                    <span>
+                        Don't have an account?
+                    </span>
+
+                    <a href="register.html">
+                        Create Account
+                    </a>
+
+                </div>
+
+
+                <!-- Back Home -->
+                <a
+                    href="index.html"
+                    class="back-home"
+                >
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Store
+                </a>
+
+            </section>
+
+
+            <!-- Footer -->
+            <p class="auth-copyright">
+                © 2026 SMART COMPUTER & NETWORK.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- Authentication JavaScript -->
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

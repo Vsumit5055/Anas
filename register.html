@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Create an account at SMART COMPUTER & NETWORK"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b1220"
+    >
+
+    <title>Create Account | SMART COMPUTER & NETWORK</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Authentication Styles -->
+    <link
+        rel="stylesheet"
+        href="css/auth.css"
+    >
+
+</head>
+
+<body>
+
+    <main class="auth-page">
+
+        <!-- Background -->
+        <div class="auth-background">
+
+            <span class="bg-orb bg-orb-one"></span>
+            <span class="bg-orb bg-orb-two"></span>
+
+            <span class="bg-grid"></span>
+
+        </div>
+
+
+        <div class="auth-container">
+
+            <!-- Brand -->
+            <a
+                href="index.html"
+                class="auth-brand"
+                aria-label="SMART COMPUTER & NETWORK Home"
+            >
+
+                <span class="auth-brand-mark">
+                    SCN
+                </span>
+
+                <span class="auth-brand-text">
+
+                    <strong>
+                        SMART COMPUTER
+                    </strong>
+
+                    <small>
+                        & NETWORK
+                    </small>
+
+                </span>
+
+            </a>
+
+
+            <!-- Register Card -->
+            <section class="auth-card register-card">
+
+                <!-- Header -->
+                <div class="auth-card-header">
+
+                    <div class="auth-icon">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+
+                    <span class="auth-eyebrow">
+                        JOIN SMART COMPUTER
+                    </span>
+
+                    <h1>
+                        Create your account
+                    </h1>
+
+                    <p>
+                        Create an account to manage orders,
+                        wishlist and your shopping experience.
+                    </p>
+
+                </div>
+
+
+                <!-- Status -->
+                <div
+                    id="authMessage"
+                    class="auth-message"
+                    role="alert"
+                    aria-live="polite"
+                ></div>
+
+
+                <!-- Register Form -->
+                <form
+                    id="registerForm"
+                    class="auth-form"
+                    novalidate
+                >
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+
+                        <label for="registerName">
+                            Full Name
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-user input-icon"></i>
+
+                            <input
+                                type="text"
+                                id="registerName"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                minlength="2"
+                                required
+                            >
+
+                        </div>
+
+                        <span
+                            class="field-error"
+                            id="registerNameError"
+                        ></span>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="registerEmail">
+                            Email Address
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-envelope input-icon"></i>
+
+                            <input
+                                type="email"
+                                id="registerEmail"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                        <span
+                            class="field-error"
+                            id="registerEmailError"
+                        ></span>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="registerPassword">
+                            Password
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-lock input-icon"></i>
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                name="password"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-password-toggle="registerPassword"
+                                aria-label="Show password"
+                            >
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                        <!-- Strength -->
+                        <div class="password-strength">
+
+                            <div class="strength-bar">
+
+                                <span
+                                    id="strengthProgress"
+                                ></span>
+
+                            </div>
+
+                            <span
+                                id="strengthText"
+                                class="strength-text"
+                            >
+                                Enter a password
+                            </span>
+
+                        </div>
+
+                        <span
+                            class="field-error"
+                            id="registerPasswordError"
+                        ></span>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-shield-halved input-icon"></i>
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-password-toggle="confirmPassword"
+                                aria-label="Show password"
+                            >
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                        <span
+                            class="field-error"
+                            id="confirmPasswordError"
+                        ></span>
+
+                    </div>
+
+
+                    <!-- Terms -->
+                    <div class="form-options">
+
+                        <label class="checkbox-label terms-label">
+
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                name="terms"
+                                required
+                            >
+
+                            <span class="custom-checkbox">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                I agree to the
+                                <a href="#">
+                                    Terms & Conditions
+                                </a>
+                                and
+                                <a href="#">
+                                    Privacy Policy
+                                </a>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Submit -->
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                    >
+
+                        <span class="button-text">
+                            Create Account
+                        </span>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+
+                <!-- Divider -->
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+
+                <!-- Login -->
+                <div class="auth-switch">
+
+                    <span>
+                        Already have an account?
+                    </span>
+
+                    <a href="login.html">
+                        Sign In
+                    </a>
+
+                </div>
+
+
+                <!-- Home -->
+                <a
+                    href="index.html"
+                    class="back-home"
+                >
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Store
+                </a>
+
+            </section>
+
+
+            <p class="auth-copyright">
+                © 2026 SMART COMPUTER & NETWORK.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

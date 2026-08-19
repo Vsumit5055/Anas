@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | Smart Computer & Network</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="container navbar-container">
+
+            <a href="index.html" class="logo">
+                SMART COMPUTER
+                <span>& NETWORK</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <a
+                    href="wishlist.html"
+                    class="cart-icon-wrapper"
+                    aria-label="Wishlist"
+                >
+                    ♡
+                    <span data-wishlist-count>0</span>
+                </a>
+
+                <a
+                    href="cart.html"
+                    class="cart-icon-wrapper"
+                    aria-label="Shopping cart"
+                >
+                    🛒
+                    <span class="cart-count" data-cart-count>0</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         CART PAGE
+    ====================================================== -->
+
+    <main class="cart-page">
+
+        <div class="container">
+
+            <!-- PAGE HEADER -->
+
+            <div class="cart-page-header">
+
+                <div>
+                    <span class="section-label">YOUR CART</span>
+
+                    <h1>
+                        Shopping Cart
+                    </h1>
+
+                    <p>
+                        Review your products and complete your order.
+                    </p>
+                </div>
+
+                <a href="shop.html" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 EMPTY CART
+            ================================================== -->
+
+            <section class="empty-cart" id="emptyCart">
+
+                <div class="empty-cart-icon">
+                    🛒
+                </div>
+
+                <h2>Your Cart is Empty</h2>
+
+                <p>
+                    Looks like you haven't added anything to your cart yet.
+                </p>
+
+                <a href="shop.html" class="btn-primary">
+                    Start Shopping
+                </a>
+
+            </section>
+
+
+            <!-- =================================================
+                 CART CONTENT
+            ================================================== -->
+
+            <section class="cart-layout" id="cartContent">
+
+                <!-- CART PRODUCTS -->
+
+                <div class="cart-products-section">
+
+                    <div class="cart-products-header">
+
+                        <h2>
+                            Cart Items
+                            <span id="cartItemsCount">(0)</span>
+                        </h2>
+
+                        <button
+                            type="button"
+                            class="clear-cart-btn"
+                            id="clearCartBtn">
+                            Clear Cart
+                        </button>
+
+                    </div>
+
+
+                    <!-- PRODUCTS WILL BE INSERTED HERE -->
+
+                    <div
+                        class="cart-items"
+                        id="cartItems">
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     ORDER SUMMARY
+                ================================================== -->
+
+                <aside class="cart-summary">
+
+                    <h2>Order Summary</h2>
+
+
+                    <div class="summary-row">
+
+                        <span>Subtotal</span>
+
+                        <strong id="cartSubtotal">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row discount-row">
+
+                        <span>Discount</span>
+
+                        <strong id="cartDiscount">
+                            - ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Shipping</span>
+
+                        <strong id="cartShipping">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Tax</span>
+
+                        <strong id="cartTax">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-divider"></div>
+
+
+                    <div class="summary-total">
+
+                        <span>Grand Total</span>
+
+                        <strong id="cartGrandTotal">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <!-- FREE SHIPPING MESSAGE -->
+
+                    <div
+                        class="free-shipping-message"
+                        id="freeShippingMessage">
+                        Add products to calculate shipping.
+                    </div>
+
+
+                    <!-- CHECKOUT -->
+
+                    <button
+                        type="button"
+                        class="checkout-btn"
+                        id="checkoutBtn">
+                        Proceed to Checkout
+                    </button>
+
+
+                    <!-- PAYMENT INFO -->
+
+                    <div class="secure-checkout">
+
+                        🔒 Secure Checkout
+
+                    </div>
+
+                </aside>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+
+</body>
+
+</html>
