@@ -1,0 +1,8 @@
+﻿const express = require("express");
+
+const router = express.Router();
+
+// Product routes will be added gradually in the upcoming steps.
+// STEP 8.29+ will add controller handlers and authorization.
+
+module.exports = router;

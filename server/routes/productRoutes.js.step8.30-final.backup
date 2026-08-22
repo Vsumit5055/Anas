@@ -1,0 +1,17 @@
+﻿const express = require("express");
+
+const authMiddleware = require("../middleware/authMiddleware");
+const adminMiddleware = require("../middleware/adminMiddleware");
+
+const router = express.Router();
+
+// Product controller handlers will be connected in upcoming steps.
+
+// Admin-protected Product route preparation
+// Actual controller handlers will be added from STEP 8.33 onward.
+
+// router.post("/", authMiddleware, adminMiddleware, createProduct);
+// router.put("/:id", authMiddleware, adminMiddleware, updateProduct);
+// router.delete("/:id", authMiddleware, adminMiddleware, deleteProduct);
+
+module.exports = router;
