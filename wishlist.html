@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Save and manage your favorite computer products at SMART COMPUTER & NETWORK."
+    >
+
+    <title>Wishlist | SMART COMPUTER & NETWORK</title>
+
+    <link
+        rel="stylesheet"
+        href="css/shop.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/wishlist.css"
+    >
+
+</head>
+
+<body data-page="wishlist">
+
+    <header class="shop-header">
+
+        <div class="header-container">
+
+            <a
+                href="index.html"
+                class="shop-logo"
+                aria-label="SMART COMPUTER & NETWORK Home"
+            >
+
+                <span class="logo-icon">
+                    SC
+                </span>
+
+                <span class="logo-text">
+
+                    <strong>
+                        SMART COMPUTER
+                    </strong>
+
+                    <small>
+                        & NETWORK
+                    </small>
+
+                </span>
+
+            </a>
+
+
+            <!-- Main Navigation -->
+
+            <nav
+                class="main-nav"
+                aria-label="Main navigation"
+            >
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a
+                    href="shop.html"
+                    
+                >
+                    Shop
+                </a>
+
+                <a href="#">
+                    Categories
+                </a>
+
+                <a href="#">
+                    Deals
+                </a>
+
+                <a href="#">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- Header Actions -->
+
+            <div class="header-actions">
+
+                <a
+                    href="wishlist.html"
+                    class="header-action active"
+                    aria-label="Wishlist"
+                >
+
+                    ♡
+
+                    <span
+                        data-wishlist-count
+                        aria-label="0 items in wishlist"
+                    >
+                        0
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="cart.html"
+                    class="header-action"
+                    aria-label="Shopping cart"
+                >
+
+                    🛒
+
+                    <span
+                        id="cartCount"
+                        data-cart-count
+                    >
+                        0
+                    </span>
+
+                </a>
+
+
+                <button
+                    type="button"
+                    class="mobile-menu-button"
+                    id="mobileMenuButton"
+                    aria-label="Open menu"
+                >
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+
+
+    <main class="wishlist-page">
+
+        <div class="wishlist-container">
+
+            <div class="wishlist-header">
+
+                <div class="wishlist-header-left">
+
+                    <span class="wishlist-eyebrow">
+                        YOUR SAVED PRODUCTS
+                    </span>
+
+                    <h1>
+                        My Wishlist
+                    </h1>
+
+                    <p>
+                        Save your favorite products and keep them ready for your next purchase.
+                    </p>
+
+                </div>
+
+                <div class="wishlist-header-actions">
+
+                    <span
+                        id="wishlist-page-count"
+                        class="wishlist-count-text"
+                    >
+                        0 items
+                    </span>
+
+                    <button
+                        type="button"
+                        id="clear-wishlist"
+                        class="clear-wishlist-btn"
+                    >
+                        Clear Wishlist
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <section
+                id="wishlist-empty"
+                class="wishlist-empty"
+                hidden
+                aria-live="polite"
+            >
+
+                <div class="wishlist-empty-content">
+
+                    <div
+                        class="wishlist-empty-icon"
+                        aria-hidden="true"
+                    >
+                        ♡
+                    </div>
+
+                    <span class="wishlist-eyebrow">
+                        NOTHING SAVED YET
+                    </span>
+
+                    <h2>
+                        Your Wishlist is Empty
+                    </h2>
+
+                    <p>
+                        Save products you love from the Shop and they will appear here.
+                    </p>
+
+                    <a
+                        href="shop.html"
+                        class="wishlist-shop-btn"
+                    >
+                        Continue Shopping
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <section
+                id="wishlist-container"
+                class="wishlist-grid"
+                aria-label="Wishlist products"
+                aria-live="polite"
+            ></section>
+
+        </div>
+
+    </main>
+
+    <footer class="shop-footer">
+
+        <div class="shop-container">
+
+            <div class="footer-grid">
+
+
+                <!-- Brand -->
+
+                <div>
+
+                    <h3>
+                        SMART COMPUTER
+                        <span>
+                            & NETWORK
+                        </span>
+                    </h3>
+
+                    <p>
+                        Premium computer hardware,
+                        networking equipment and
+                        technology products.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Quick Links -->
+
+                <div>
+
+                    <h4>
+                        Quick Links
+                    </h4>
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="shop.html">
+                        Shop
+                    </a>
+
+                    <a href="#">
+                        About
+                    </a>
+
+                    <a href="#">
+                        Contact
+                    </a>
+
+                </div>
+
+
+
+                <!-- Customer Service -->
+
+                <div>
+
+                    <h4>
+                        Customer Service
+                    </h4>
+
+                    <a href="#">
+                        Shipping
+                    </a>
+
+                    <a href="#">
+                        Returns
+                    </a>
+
+                    <a href="#">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#">
+                        Terms & Conditions
+                    </a>
+
+                </div>
+
+
+
+                <!-- Contact -->
+
+                <div>
+
+                    <h4>
+                        Contact
+                    </h4>
+
+                    <p>
+                        📍 Pune, Maharashtra
+                    </p>
+
+                    <p>
+                        📞 +91 00000 00000
+                    </p>
+
+                    <p>
+                        ✉ support@smartcomputer.in
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom -->
+
+            <div class="footer-bottom">
+
+                <span>
+
+                    ©
+                    <span id="currentYear"></span>
+
+                    SMART COMPUTER & NETWORK.
+
+                    All Rights Reserved.
+
+                </span>
+
+
+                <span>
+                    Built for technology enthusiasts.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+    <script src="js/api.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/wishlist.js"></script>
+
+</body>
+
+</html>
