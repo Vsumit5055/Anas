@@ -18,10 +18,14 @@
    Later this can be replaced with API data.
 ========================================================= */
 
+<<<<<<< HEAD
 /* Products loaded from backend — fallback to empty array until API responds */
 let products = [];
 
 const _STATIC_PRODUCTS = [
+=======
+const products = [
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
     {
         id: 1,
@@ -264,6 +268,7 @@ const _STATIC_PRODUCTS = [
 window.products = products;
 window.smartComputerWishlistProductSource = true;
 
+<<<<<<< HEAD
 /* =========================================================
    LOAD PRODUCTS FROM BACKEND API
 ========================================================= */
@@ -304,6 +309,8 @@ async function loadProductsFromAPI() {
     if (typeof window.updateWishlistUI === "function") window.updateWishlistUI();
 }
 
+=======
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
 /* =========================================================
    CONSTANTS
@@ -442,6 +449,7 @@ let cartItems =
    INITIALIZATION
 ========================================================= */
 
+<<<<<<< HEAD
 if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => {
         initializeShop();
@@ -462,6 +470,21 @@ if (document.readyState === "loading") {
         window.products = products;
         renderShop();
     }
+=======
+if (
+    document.readyState === "loading"
+) {
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        initializeShop
+    );
+
+} else {
+
+    initializeShop();
+
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 }
 
 
@@ -493,7 +516,17 @@ function initializeShop() {
 
     updateCartCount();
 
+<<<<<<< HEAD
     /* Products are loaded async via loadProductsFromAPI() */
+=======
+    renderShop();
+
+    if (
+        typeof window.updateWishlistUI === "function"
+    ) {
+        window.updateWishlistUI();
+    }
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
 }
 

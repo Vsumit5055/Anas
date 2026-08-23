@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿/* =========================================================
+=======
+/* =========================================================
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
    SMART COMPUTER & NETWORK
    AUTHENTICATION UI
    LOGIN + REGISTER + FORGOT PASSWORD
@@ -369,6 +373,7 @@ const setupPasswordToggles = () => {
 };
 
 
+<<<<<<< HEAD
 
 /* =========================================================
    STEP 21 — AUTHENTICATION API
@@ -672,6 +677,8 @@ const getCurrentUser = async () => {
     }
 };
 
+=======
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 /* =========================================================
    LOGIN
 ========================================================= */
@@ -792,7 +799,11 @@ const setupLogin = () => {
     /* Submit */
     form.addEventListener(
         "submit",
+<<<<<<< HEAD
         async (event) => {
+=======
+        (event) => {
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
             event.preventDefault();
 
@@ -900,19 +911,28 @@ const setupLogin = () => {
             }
 
 
+<<<<<<< HEAD
             /* =====================================================
                BACKEND LOGIN
             ===================================================== */
 
+=======
+            /* Demo loading */
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
             const button =
                 form.querySelector(
                     ".auth-submit"
                 );
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
             if (button) {
                 button.classList.add("loading");
             }
 
+<<<<<<< HEAD
             try {
 
                 const response =
@@ -1011,6 +1031,28 @@ const setupLogin = () => {
                     );
                 }
             }
+=======
+
+            setTimeout(
+                () => {
+
+                    if (button) {
+                        button.classList.remove(
+                            "loading"
+                        );
+                    }
+
+
+                    showMessage(
+                        "Frontend validation successful. Backend authentication will be connected in the next stage.",
+                        "success"
+                    );
+
+                },
+                700
+            );
+
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
         }
     );
 
@@ -1211,7 +1253,11 @@ const setupRegister = () => {
     /* Submit */
     form.addEventListener(
         "submit",
+<<<<<<< HEAD
         async (event) => {
+=======
+        (event) => {
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
             event.preventDefault();
 
@@ -1347,19 +1393,28 @@ const setupRegister = () => {
             }
 
 
+<<<<<<< HEAD
             /* =====================================================
                BACKEND REGISTRATION
             ===================================================== */
 
+=======
+            /* Loading */
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
             const button =
                 form.querySelector(
                     ".auth-submit"
                 );
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
             if (button) {
                 button.classList.add("loading");
             }
 
+<<<<<<< HEAD
             try {
 
                 const response =
@@ -1468,6 +1523,46 @@ const setupRegister = () => {
                     );
                 }
             }
+=======
+
+            setTimeout(
+                () => {
+
+                    if (button) {
+                        button.classList.remove(
+                            "loading"
+                        );
+                    }
+
+
+                    showMessage(
+                        "Account details validated successfully. Backend registration will be connected in the next stage.",
+                        "success"
+                    );
+
+
+                    form.reset();
+
+                    updatePasswordStrength("");
+
+                    document
+                        .querySelectorAll(
+                            ".input-wrapper"
+                        )
+                        .forEach(
+                            (wrapper) => {
+                                wrapper.classList.remove(
+                                    "success",
+                                    "error"
+                                );
+                            }
+                        );
+
+                },
+                700
+            );
+
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
         }
     );
 
@@ -1644,4 +1739,8 @@ document.addEventListener(
         setupForgotPassword();
 
     }
+<<<<<<< HEAD
 );
+=======
+);
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a

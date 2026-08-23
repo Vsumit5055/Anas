@@ -1421,6 +1421,7 @@ document.addEventListener(
    PUBLIC API
 ========================================================= */
 
+<<<<<<< HEAD
 /* =========================================================
    BACKEND SYNC
 ========================================================= */
@@ -1492,6 +1493,10 @@ window.clearWishlist = function() {
 };
 
 window.WishlistAPI = WishlistAPI;
+=======
+window.getWishlist =
+    getWishlist;
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
 window.addToWishlist =
     addToWishlist;

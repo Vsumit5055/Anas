@@ -1484,7 +1484,18 @@ document.addEventListener(
                     }
 
 
+<<<<<<< HEAD
                     window.location.href = "checkout.html";
+=======
+                    /*
+                     * Checkout system will be
+                     * implemented in a future section.
+                     */
+
+                    Cart.showNotification(
+                        "Checkout system coming soon."
+                    );
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
                 }
             );
@@ -1510,6 +1521,7 @@ document.addEventListener(
 
 
 /* =========================================================
+<<<<<<< HEAD
    BACKEND SYNC
    When user is logged in, mirror cart operations to the API.
 ========================================================= */
@@ -1590,3 +1602,9 @@ Cart.clear = function() {
 
 window.Cart = Cart;
 window.CartAPI = CartAPI;
+=======
+   GLOBAL ACCESS
+========================================================= */
+
+window.Cart = Cart;
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a

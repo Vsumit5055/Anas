@@ -1891,15 +1891,23 @@ function saveFrontendOrder(order) {
 
 
 /* =========================================================
+<<<<<<< HEAD
    PLACE ORDER — BACKEND CONNECTED
 ========================================================= */
 
 async function placeOrder() {
+=======
+   PLACE ORDER
+========================================================= */
+
+function placeOrder() {
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 
     if (!validateForm()) {
         return;
     }
 
+<<<<<<< HEAD
     const order = collectOrderData();
 
     saveCustomerAddress(order);
@@ -1962,6 +1970,37 @@ async function placeOrder() {
     saveFrontendOrder(order);
     clearCartStorage();
     showSuccessModal(order.orderNumber);
+=======
+
+    const order =
+        collectOrderData();
+
+
+    saveCustomerAddress(
+        order
+    );
+
+
+    saveFrontendOrder(
+        order
+    );
+
+
+    /*
+        FRONTEND ONLY:
+        No backend request.
+        No real payment.
+    */
+
+
+    clearCartStorage();
+
+
+    showSuccessModal(
+        order.orderNumber
+    );
+
+>>>>>>> ea20918e076d98a8cf74b64dc2f6d0152da9924a
 }
 
 
